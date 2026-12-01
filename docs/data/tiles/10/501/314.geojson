@@ -1,1 +1,6 @@
-{}
+{
+	"type": "FeatureCollection",
+	"features": [
+		{"geometry":{"coordinates":[-3.84594,56.76596],"type":"Point"},"properties":{"_source":"perth_and_kinross_council","address":"The Church Halls, Main Road, Blair Atholl PH18 5SP","contact":"Tel: ; Email: andrea.caldwell66@gmail.com","description":"Hot drinks, cakes & biscuits, chat, crafts, games and puzzles. All welcome","hours":{"_text":"Wednesdays, midday - 3.00pm","opening":"We 12:00-15:00"},"title":"Wednesday Wellbeing Club"},"type":"Feature"}
+	]
+}
